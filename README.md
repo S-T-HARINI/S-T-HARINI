@@ -1,170 +1,151 @@
+:::writing{variant="document" id="73182"}
+ <div align="center">
 
-<!-- OBSIDIAN SILVER | S T HARINI -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:27272A,100:09090B&height=190&section=header&text=S%20T%20Harini&fontSize=55&fontColor=E4E4E7&fontAlignY=38&desc=EVOLVING%20DEVELOPER&descSize=15&descAlignY=60&descColor=A1A1AA&animation=fadeIn" />
 
-<div align="center">
+<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:111111,50:454545,75:111111,100:000000&height=210&text=S%20T%20Harini&fontSize=70&fontColor=E5E5E5&fontAlignY=42&desc=E%20V%20O%20L%20V%20I%20N%20G%20%20D%20E%20V%20E%20L%20O%20P%20E%20R&descSize=15&descAlignY=70" alt="S T Harini — Evolving Developer"/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=A1A1AA&center=true&vCenter=true&width=650&lines=Building+ideas+into+software.;Exploring+the+world+of+3D+visualization.;Developing+backend+systems.;Learning%2C+building%2C+and+evolving.)](https://git.io/typing-svg)
 
-# S T Harini
+<br/>
 
-**Evolving Developer**
+**B.Tech Computer Science and Engineering (Core)**
 
-`B.Tech CSE (Core)` · `VIT Vellore` · `Second Year`
+Second-year undergraduate · VIT Vellore
 
-<a href="mailto:stharini2613@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT-EMAIL-C0C0C0?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=111111"/>
-</a>
-<a href="https://github.com/S-T-HARINI?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-C0C0C0?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=111111"/>
-</a>
+<br/>
+
+[![Email](https://img.shields.io/badge/EMAIL-09090B?style=for-the-badge&logo=gmail&logoColor=E4E4E7)](mailto:stharini2613@gmail.com)
+[![GitHub](https://img.shields.io/badge/EXPLORE-09090B?style=for-the-badge&logo=github&logoColor=E4E4E7)](https://github.com/S-T-HARINI?tab=repositories)
 
 </div>
 
 ---
 
-## Ⅰ. About Me
+## I. About Me
 
-I am a second-year Computer Science and Engineering undergraduate at VIT Vellore, exploring software engineering through practical development.
+I'm **S T Harini**, a Computer Science undergraduate interested in building software that combines engineering, creativity and practical problem-solving.
 
-My interests include web applications, backend systems, data optimization and interactive scientific visualization.
+I explore different areas of development through hands-on projects, particularly:
+
+- Interactive 3D visualization and scientific exploration.
+- Backend engineering and distributed systems.
+- Full-stack web development.
+- Software architecture and problem-solving.
+
+I believe in learning by building, experimenting with ideas and continuously improving my engineering skills.
 
 ---
 
-## Ⅱ. Technical Arsenal
+## II. Selected Projects
 
 <div align="center">
 
-**Programming Languages**
+### 01 · NOCTHERIS
 
-<br/>
-
-<img src="https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c&logoColor=C0C0C0"/>
-<img src="https://img.shields.io/badge/C%2B%2B-111111?style=for-the-badge&logo=cplusplus&logoColor=C0C0C0"/>
-<img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=C0C0C0"/>
-<img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=C0C0C0"/>
-
-**Web Technologies**
-
-<br/>
-
-<img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=C0C0C0"/>
-<img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css&logoColor=C0C0C0"/>
-
-**Development Fundamentals**
-
-<br/>
-
-<img src="https://img.shields.io/badge/OOP-111111?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=C0C0C0"/>
-<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=C0C0C0"/>
-<img src="https://img.shields.io/badge/Version_Control-111111?style=for-the-badge"/>
-
-</div>
-
----
-
-## Ⅲ. Selected Projects
-
-### [NOCTHERIS ↗](https://github.com/S-T-HARINI/NOCTHERIS)
-
-`3D Visualization` `Scientific Exploration` `Engineering`
-
-An ecosystem of interactive 3D universes encompassing mechanical engineering, astronomy and human anatomy.
-
-- **FORGEXIN** — Mechanical engineering
-- **NEBURION** — Astronomy and astrophysics
-- **CORVANT** — Human anatomy
-
-[![Repository](https://img.shields.io/badge/EXPLORE_NOCTHERIS-C0C0C0?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/S-T-HARINI/NOCTHERIS)
-
----
-
-### [PAXORY ↗](https://github.com/S-T-HARINI/PAXORY)
-
-`Cloud Storage` `File Deduplication` `Data Optimization`
-
-A cloud storage application that optimizes storage by detecting duplicate files and avoiding redundant data storage.
-
-[![Repository](https://img.shields.io/badge/EXPLORE_PAXORY-C0C0C0?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/S-T-HARINI/PAXORY)
-
----
-
-### [EchoLet ↗](https://github.com/S-T-HARINI/Echolet)
-
-`Backend Systems` `Asynchronous Processing` `Reliability`
-
-A workshop registration and notification system designed with persistent storage, asynchronous processing and automatic retries.
-
-[![Repository](https://img.shields.io/badge/EXPLORE_ECHOLET-C0C0C0?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/S-T-HARINI/Echolet)
-
----
-
-### [AthlosLab ↗](https://github.com/S-T-HARINI/AthlosLab)
-
-`Coding Platform` `Education` `Competitive Programming`
-
-A platform for programming practice, assessments and coding competitions across different difficulty levels.
-
-[![Repository](https://img.shields.io/badge/EXPLORE_ATHLOSLAB-C0C0C0?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/S-T-HARINI/AthlosLab)
-
----
-
-## Ⅳ. Contribution Calendar
-
-<div align="center">
-
-<a href="https://github.com/S-T-HARINI">
-<img width="100%" src="https://ghchart.rshah.org/C0C0C0/S-T-HARINI" alt="GitHub contribution calendar"/>
+<a href="https://github.com/S-T-HARINI/NOCTHERIS">
+<img width="100%" src="https://img.shields.io/badge/NOCTHERIS-Scientific%20%26%20Engineering%20Universes-18181B?style=for-the-badge&logo=threedotjs&logoColor=E4E4E7" />
 </a>
 
-<sub>Contribution history based on public GitHub activity.</sub>
+**A unified interactive 3D exploration platform.**
 
-</div>
-
----
-
-## Ⅴ. GitHub Analytics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=S-T-HARINI&show_icons=true&bg_color=0A0A0A&title_color=E5E5E5&text_color=C0C0C0&icon_color=FFFFFF&border_color=555555&border_radius=8" alt="GitHub statistics"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=S-T-HARINI&layout=compact&bg_color=0A0A0A&title_color=E5E5E5&text_color=C0C0C0&border_color=555555&border_radius=8" alt="Repository languages"/>
-
-<br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com/?user=S-T-HARINI&background=0A0A0A&border=555555&stroke=777777&ring=C0C0C0&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=C0C0C0&currStreakLabel=E5E5E5&sideLabels=C0C0C0&dates=999999&border_radius=8" alt="GitHub contribution streak"/>
-
-</div>
-
----
-
-## Ⅵ. Development Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=S-T-HARINI&bg_color=080808&color=C0C0C0&line=E5E5E5&point=FFFFFF&area=true&area_color=777777&border_color=555555&hide_title=true" alt="GitHub activity graph"/>
-
-</div>
-
----
-
-## Ⅶ. Contact
-
-<div align="center">
-
-**S T Harini**
-
-Evolving Developer · VIT Vellore
-
-[stharini2613@gmail.com](mailto:stharini2613@gmail.com)
+Exploring astronomy, mechanical engineering and human anatomy through immersive scientific and engineering visualizations.
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=S-T-HARINI&label=PROFILE+VIEWS&color=555555&style=for-the-badge"/>
+### 02 · PAXORY
 
-<br/><br/>
+<a href="https://github.com/S-T-HARINI/PAXORY">
+<img width="100%" src="https://img.shields.io/badge/PAXORY-Cloud%20Storage%20System-18181B?style=for-the-badge&logo=icloud&logoColor=E4E4E7" />
+</a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:555555,100:000000&height=45&section=footer"/>
+**Cloud storage with intelligent file management.**
+
+A storage platform incorporating file deduplication to reduce redundant data storage.
+
+<br/>
+
+### 03 · Echolet
+
+<a href="https://github.com/S-T-HARINI/Echolet">
+<img width="100%" src="https://img.shields.io/badge/ECHOLET-Backend%20Systems-18181B?style=for-the-badge&logo=fastapi&logoColor=E4E4E7" />
+</a>
+
+**Workshop registration and notification system.**
+
+Built around persistent storage, asynchronous processing and retry mechanisms.
+
+<br/>
+
+### 04 · AthlosLab
+
+<a href="https://github.com/S-T-HARINI/AthlosLab">
+<img width="100%" src="https://img.shields.io/badge/ATHLOSLAB-Coding%20Platform-18181B?style=for-the-badge&logo=github&logoColor=E4E4E7" />
+</a>
+
+**A programming practice and assessment platform.**
+
+Designed around programming exercises, assessments and competitive coding across different difficulty levels.
 
 </div>
+
+---
+
+## III. Technical Toolkit
+
+<div align="center">
+
+**Languages**
+
+![C](https://img.shields.io/badge/C-18181B?style=for-the-badge&logo=c&logoColor=A1A1AA)
+![C++](https://img.shields.io/badge/C%2B%2B-18181B?style=for-the-badge&logo=cplusplus&logoColor=A1A1AA)
+![Java](https://img.shields.io/badge/Java-18181B?style=for-the-badge&logo=openjdk&logoColor=A1A1AA)
+![Python](https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=A1A1AA)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=A1A1AA)
+
+**Web Development**
+
+![HTML5](https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=A1A1AA)
+![CSS3](https://img.shields.io/badge/CSS3-18181B?style=for-the-badge&logo=css3&logoColor=A1A1AA)
+
+**Tools and Concepts**
+
+![Git](https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=A1A1AA)
+![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=A1A1AA)
+![OOP](https://img.shields.io/badge/OOP-18181B?style=for-the-badge&logoColor=A1A1AA)
+![VS Code](https://img.shields.io/badge/VS%20Code-18181B?style=for-the-badge&logo=visualstudiocode&logoColor=A1A1AA)
+
+</div>
+
+---
+
+## IV. GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=S-T-HARINI&show_icons=true&theme=transparent&hide_border=true&title_color=E4E4E7&text_color=A1A1AA&icon_color=A1A1AA&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=S-T-HARINI&theme=transparent&hide_border=true&ring=A1A1AA&fire=E4E4E7&currStreakLabel=E4E4E7&sideLabels=A1A1AA&dates=71717A" />
+
+<br/>
+
+<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=S-T-HARINI&layout=compact&theme=transparent&hide_border=true&title_color=E4E4E7&text_color=A1A1AA" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Always building. Always evolving.
+
+*Turning curiosity into code, and ideas into experiences.*
+
+<br/>
+
+<a href="mailto:stharini2613@gmail.com">Get in touch</a> · <a href="https://github.com/S-T-HARINI">GitHub Profile</a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:27272A,100:09090B&height=110&section=footer" />
+
+</div>
+:::
