@@ -1,4 +1,4 @@
-:::writing{variant="document" id="73182"}
+
  <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:27272A,100:09090B&height=190&section=header&text=S%20T%20Harini&fontSize=55&fontColor=E4E4E7&fontAlignY=38&desc=EVOLVING%20DEVELOPER&descSize=15&descAlignY=60&descColor=A1A1AA&animation=fadeIn" />
@@ -147,5 +147,4 @@ Designed around programming exercises, assessments and competitive coding across
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:27272A,100:09090B&height=110&section=footer" />
 
-</div>
-:::
+</div
