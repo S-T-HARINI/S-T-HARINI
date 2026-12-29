@@ -37,59 +37,63 @@ I believe in learning by building, experimenting with ideas and continuously imp
 
 ---
 
-## II. Selected Projects
+## ## II. Selected Projects
 
-<div align="center">
+\<table>
+\<tr>
+\<td width="50%" align="center" valign="top">
 
 ### 01 · NOCTHERIS
 
-<a href="https://github.com/S-T-HARINI/NOCTHERIS">
-<img width="100%" src="https://img.shields.io/badge/NOCTHERIS-Scientific%20%26%20Engineering%20Universes-18181B?style=for-the-badge&logo=threedotjs&logoColor=E4E4E7" />
-</a>
+\<a href="[https://github.com/S-T-HARINI/NOCTHERIS](https://github.com/S-T-HARINI/NOCTHERIS)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-27272A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-27272A?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
 
-**A unified interactive 3D exploration platform.**
+**Scientific & Engineering Universes**
 
-Exploring astronomy, mechanical engineering and human anatomy through immersive scientific and engineering visualizations.
+Interactive 3D exploration across astronomy, mechanical engineering and human anatomy.
 
-<br/>
+\</td> \<td width="50%" align="center" valign="top">
 
 ### 02 · PAXORY
 
-<a href="https://github.com/S-T-HARINI/PAXORY">
-<img width="100%" src="https://img.shields.io/badge/PAXORY-Cloud%20Storage%20System-18181B?style=for-the-badge&logo=icloud&logoColor=E4E4E7" />
-</a>
+\<a href="[https://github.com/S-T-HARINI/PAXORY](https://github.com/S-T-HARINI/PAXORY)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-27272A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-27272A?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
 
-**Cloud storage with intelligent file management.**
+**Cloud Storage System**
 
-A storage platform incorporating file deduplication to reduce redundant data storage.
+Cloud storage with file deduplication to reduce redundant data storage.
 
-<br/>
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" align="center" valign="top">
 
-### 03 · Echolet
+### 03 · ECHOLET
 
-<a href="https://github.com/S-T-HARINI/Echolet">
-<img width="100%" src="https://img.shields.io/badge/ECHOLET-Backend%20Systems-18181B?style=for-the-badge&logo=fastapi&logoColor=E4E4E7" />
-</a>
+\<a href="[https://github.com/S-T-HARINI/Echolet](https://github.com/S-T-HARINI/Echolet)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-27272A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-27272A?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
 
-**Workshop registration and notification system.**
+**Backend Systems**
 
-Built around persistent storage, asynchronous processing and retry mechanisms.
+Workshop registration and notifications with persistent storage, asynchronous processing and retries.
 
-<br/>
+\</td> \<td width="50%" align="center" valign="top">
 
-### 04 · AthlosLab
+### 04 · ATHLOSLAB
 
-<a href="https://github.com/S-T-HARINI/AthlosLab">
-<img width="100%" src="https://img.shields.io/badge/ATHLOSLAB-Coding%20Platform-18181B?style=for-the-badge&logo=github&logoColor=E4E4E7" />
-</a>
+\<a href="[https://github.com/S-T-HARINI/AthlosLab](https://github.com/S-T-HARINI/AthlosLab)"> \<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-27272A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-27272A?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-**A programming practice and assessment platform.**
+**Coding Platform**
 
-Designed around programming exercises, assessments and competitive coding across different difficulty levels.
+Programming practice, assessments and competitive coding across different difficulty levels.
 
-</div>
+\</td>
+\</tr>
+\</table>
 
----
 
 ## III. Technical Toolkit
 
