@@ -1,11 +1,10 @@
-
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:27272A,100:09090B&height=190&section=header&text=S%20T%20Harini&fontSize=55&fontColor=E4E4E7&fontAlignY=38&desc=EVOLVING%20DEVELOPER&descSize=15&descAlignY=60&descColor=A1A1AA&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,35:3F3F46,70:71717A,100:D4D4D8&height=270&section=header&text=S%20T%20Harini&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=EVOLVING%20DEVELOPER&descSize=21&descAlignY=58&descColor=E4E4E7&animation=twinkling" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=A1A1AA&center=true&vCenter=true&width=650&lines=Building+ideas+into+software.;Exploring+interactive+3D+visualization.;Developing+backend+systems.;Learning%2C+building%2C+and+evolving.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=D4D4D8&center=true&vCenter=true&width=700&lines=Building+ideas+into+software.;Exploring+interactive+3D+visualization.;Developing+backend+systems.;Learning%2C+building%2C+and+evolving.)](https://git.io/typing-svg)
 
 <br/>
 
@@ -47,26 +46,26 @@ I believe in learning by building, experimenting with ideas and continuously imp
 <tr>
 <td width="50%" align="center" valign="top">
 
-### 01 · NOCTHERIS
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,50:52525B,100:A1A1AA&height=115&section=header&text=NOCTHERIS&fontSize=27&fontColor=FFFFFF&animation=twinkling" />
+
+**01 · Scientific & Engineering Universes**
 
 <a href="https://github.com/S-T-HARINI/NOCTHERIS">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-27272A?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-27272A?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
-**Scientific & Engineering Universes**
 
 Interactive 3D exploration across astronomy, mechanical engineering and human anatomy.
 
 </td>
 <td width="50%" align="center" valign="top">
 
-### 02 · PAXORY
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,50:52525B,100:A1A1AA&height=115&section=header&text=PAXORY&fontSize=27&fontColor=FFFFFF&animation=twinkling" />
+
+**02 · Cloud Storage System**
 
 <a href="https://github.com/S-T-HARINI/PAXORY">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-27272A?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-27272A?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
-**Cloud Storage System**
 
 Cloud storage with file deduplication to reduce redundant data storage.
 
@@ -75,26 +74,26 @@ Cloud storage with file deduplication to reduce redundant data storage.
 <tr>
 <td width="50%" align="center" valign="top">
 
-### 03 · ECHOLET
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,50:52525B,100:A1A1AA&height=115&section=header&text=ECHOLET&fontSize=27&fontColor=FFFFFF&animation=twinkling" />
+
+**03 · Backend Systems**
 
 <a href="https://github.com/S-T-HARINI/Echolet">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-27272A?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-27272A?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
-**Backend Systems**
 
 Workshop registration and notifications with persistent storage, asynchronous processing and retries.
 
 </td>
 <td width="50%" align="center" valign="top">
 
-### 04 · ATHLOSLAB
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,50:52525B,100:A1A1AA&height=115&section=header&text=ATHLOSLAB&fontSize=27&fontColor=FFFFFF&animation=twinkling" />
+
+**04 · Coding Platform**
 
 <a href="https://github.com/S-T-HARINI/AthlosLab">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-27272A?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-27272A?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
-**Coding Platform**
 
 Programming practice, assessments and competitive coding across different difficulty levels.
 
@@ -162,12 +161,16 @@ Programming practice, assessments and competitive coding across different diffic
 
 <br/>
 
-<a href="mailto:stharini2613@gmail.com">GET IN TOUCH</a>
-&nbsp; · &nbsp;
-<a href="https://github.com/S-T-HARINI">GITHUB PROFILE</a>
+<a href="mailto:stharini2613@gmail.com">
+<img src="https://img.shields.io/badge/GET_IN_TOUCH-27272A?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/S-T-HARINI">
+<img src="https://img.shields.io/badge/GITHUB_PROFILE-27272A?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:27272A,100:09090B&height=110&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,35:3F3F46,70:71717A,100:D4D4D8&height=170&section=footer&animation=twinkling" />
 
 </div>
